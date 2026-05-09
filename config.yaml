@@ -1,0 +1,29 @@
+listener:
+    listen: 0.0.0.0
+    port: 8081
+    nameService: nvx-service-transaction
+    env: development
+sql:
+    enable: true
+    host: 0.0.0.0
+    port: 5432
+    username: root
+    password: development
+    database: development
+    options: sslmode=disable
+    max_conn: 100
+    min_conn: 10
+    max_conn_lifetime: 60
+    max_conn_idle_time: 30
+    health_check_period_seconds: 15
+    auto_reconnect: true
+    use_mock: false
+rabbitmq:
+    enable: true
+    host: 0.0.0.0
+    port: 5672
+    username: root
+    password: development
+    reconnectDuration: 5
+    dedicatedConnection: true
+    useMock: false
